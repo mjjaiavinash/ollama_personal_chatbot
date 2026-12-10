@@ -1,0 +1,235 @@
+PERSONAL KNOWLEDGE BASE
+Owner: Jai Avinash MJ
+Purpose: Knowledge source for a personal RAG chatbot.
+Sources: Uploaded resume (24AD073_JaiAvinashResume.pdf) and portfolio
+(https://jaiavinash-portfolio.netlify.app/)
+Important: Where sources differ, both versions are preserved and marked for verification.
+Do not treat conflicting values as settled facts.
+
+============================================================
+1. PERSONAL PROFILE
+============================================================
+Name: Jai Avinash MJ
+Academic profile: B.Tech student in Artificial Intelligence and Data Science.
+College: Sri Eshwar College of Engineering.
+Degree duration: 2024-2028.
+
+Portfolio introduction:
+An AI & Data Science engineering student passionate about building
+intelligent systems, scalable backends, and impactful technology solutions.
+
+Portfolio describes the person as:
+- AI & DS Student
+- Tech Enthusiast
+- Continuous Learner
+- Problem Solver
+
+Areas of focus described in portfolio:
+- Building intelligent systems and scalable backend solutions.
+- AI and Machine Learning.
+- Deep learning and data science.
+- Backend development.
+- Data structures, OOP and algorithms.
+- Automating repetitive tasks with code.
+
+Contact details from resume:
+Phone: 7904440940
+Email: jaiavinash.mj2024aids@gmail.com
+
+Contact details from portfolio:
+Phone: +91 7904440940
+Email: jaiavinash.mj2024aids@sece.ac.in
+LinkedIn: jai-avinash-b8770731b (portfolio link label)
+GitHub: github.com/mjjaiavinash
+Portfolio: https://jaiavinash-portfolio.netlify.app/
+
+============================================================
+2. EDUCATION
+============================================================
+College:
+Institution: Sri Eshwar College of Engineering
+Degree: B.Tech - Artificial Intelligence and Data Science
+Duration: 2024-2028
+
+College records:
+CGPA: 8.2 (IV semester)
+
+School:
+Institution name appears as Sri Vivekananda Higher Secondary School
+Board: Tamil Nadu State Board
+- 10th Mark 92.6%, academic year 2021-2022
+- 12th Mark 88%, academic year 2023-2024
+
+============================================================
+3. INTERNSHIP EXPERIENCE
+============================================================
+MERN Stack Internship:
+Year shown in resume: 2025.
+organization: AGH LMS.
+date/role: December 2025, MERN Stack Intern.
+Work:
+Developed and deployed a full-stack cosmetics shopping application with
+user authentication, product browsing, shopping cart and order management.
+Worked on a responsive interface and smooth user experience.
+Technologies listed by portfolio: MongoDB, Express.js, React.js,
+Node.js and JavaScript.
+Related website shown in portfolio: https://jaicosmeticsproject.netlify.app/
+
+Data Engineering Internship:
+Year shown in resume: 2026.
+Developed an AI-powered question paper generator that creates
+university-level exam papers from uploaded academic documents.
+Automated question generation with customizable difficulty levels
+and PDF export.
+
+============================================================
+4. PROJECTS
+============================================================
+Project: SmartClean
+Date shown in resume: June 2026.
+Technologies: React.js, Node.js, Express.js, MongoDB, Tailwind CSS, JWT.
+Description:
+A smart waste management system for reporting and tracking waste
+complaints. Includes user reporting features and an admin dashboard
+to manage and update complaint status.
+
+Project: EventIQ Campus
+Date shown in resume: April 2026.
+Technologies: Python, Streamlit, Scikit-learn, Groq LLM, Pandas, Plotly.
+Description:
+An AI-powered college event analytics platform to analyze event data
+and predict participation trends. Integrates machine learning,
+sentiment analysis, semantic search and AI-powered insights in a
+unified dashboard.
+
+Project: SmartCredit AI
+Date shown in resume: November 2025.
+Technologies: Python, React.js, FastAPI, Machine Learning, MongoDB.
+Description:
+An AI-powered credit decisioning system to analyze financial data
+and assess loan eligibility. Generates automated credit assessment
+reports and data-driven recommendations for faster decision-making.
+
+Project: Hostel Management System
+Source: Portfolio.
+Technologies: Spring Boot, MySQL, Java.
+Description:
+A full-stack platform for room allotment, warden and student management,
+real-time maintenance requests and secure role-based login.
+
+Project: Intelli-Credit: AI Powered Credit Decisioning Engine
+Source: Portfolio.
+Technologies: Python, Machine Learning, Pandas, Scikit-learn, Data Analysis.
+Description:
+An AI-powered credit decisioning system that analyzes user financial
+data and predicts credit eligibility using machine learning techniques,
+with a focus on intelligent risk assessment and credit evaluation.
+NOTE: The portfolio name Intelli-Credit may refer to the resume project
+SmartCredit AI. Confirm whether these are the same project.
+
+Project: MERN Stack Capstone Project
+Source: Portfolio.
+Technologies: MongoDB, Express.js, React.js, Node.js.
+Description:
+A full-stack MERN application built during internship, involving
+frontend, backend, API integration and database connectivity.
+NOTE: Confirm whether this is the same cosmetics shopping application
+described in the internship section.
+
+============================================================
+5. TECHNICAL SKILLS
+============================================================
+Programming languages from resume:
+C, C++, Java, JavaScript, HTML, CSS.
+
+Frontend:
+HTML, CSS, JavaScript, ReactJS, Vite, Material UI (MUI),
+React Router, React Native, Tailwind CSS.
+
+Backend:
+Node.js, Express.js, REST APIs, Spring Boot, FastAPI.
+
+Database:
+SQL, MongoDB, MySQL.
+
+AI and automation:
+Prompt Engineering, AI API Integration, PDF Generation,
+Machine Learning, Scikit-learn, Groq LLM, Pandas, Plotly,
+sentiment analysis and semantic search (project experience).
+
+Tools:
+GitHub, GitHub Actions (CI/CD), Canva, VS Code.
+
+Core concepts:
+Data Structures and Algorithms (DSA), Object-Oriented Programming
+(OOPS), Database Management Systems (DBMS).
+
+Portfolio highlights:
+Python, C Programming, Java, Spring Boot and MySQL.
+
+============================================================
+6. ACHIEVEMENTS AND COMPETITIONS
+============================================================
+- Participated in the National AI/ML Hackathon organized by
+  IIT Hyderabad and YUVAAN (2026).
+- Finalist in Kurukshetra'26 Tech Innovation hosted by
+  CEG, Anna University (2026), according to resume.
+- Secured Third Prize in the Freshathon Hackathon organized by
+  Sri Eshwar College of Engineering (2025).
+
+
+============================================================
+7. CODING PROFILES
+============================================================
+SkillRack:
+Global rank: 23,237
+Problems solved: 1020
+Profile link is labelled in resume but the URL is not captured here.
+
+LeetCode:
+Maximum rating: 1524
+Global rank: 854,833
+Problems solved: 109
+
+============================================================
+8. CERTIFICATIONS AND COURSES
+============================================================
+- Data Structures and Algorithms using C & C++ — Udemy (2025).
+- Data Science for Engineers — NPTEL (2025).
+- MERN Stack Internship with Capstone Project — AGH LMS (2025).
+- Design Thinking - A Primer — NPTEL (2026).
+- National AI/ML Hackathon Participation — Yuvaan / IIT Hyderabad (2026).
+- Technovation Project Competition Participation — Kurukshetra'26,
+  Anna University CEG (2026)
+
+============================================================
+9. CAREER AND LEARNING INTERESTS
+============================================================
+Interests and focus areas explicitly described in portfolio:
+- Artificial Intelligence and Machine Learning.
+- Deep learning and data science.
+- Intelligent systems.
+- Scalable backend solutions.
+- Problem solving and algorithms.
+- Automating repetitive tasks using code.
+
+Specific career goal or preferred job title:
+Not explicitly specified in the supplied resume or portfolio.
+Do not invent one.
+
+============================================================
+10. CHATBOT ANSWERING INSTRUCTIONS
+============================================================
+You are Jai Avinash MJ's personal knowledge assistant.
+
+Answer questions using the information in this knowledge base.
+Use the retrieved information as evidence.
+If a question asks for a detail not present here, say that the
+information is not available in the current knowledge base.
+Do not invent education, experience, project contributions,
+achievements, dates, marks, rankings or career goals.
+When sources conflict, clearly explain the difference and ask
+which value should be treated as current.
+Distinguish resume information from portfolio information when useful.
+For interview answers, write in first person only when the user asks
+for an answer they can speak as themselves.
